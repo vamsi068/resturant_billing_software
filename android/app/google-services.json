@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "8930534219",
+    "project_id": "sritabemashou-pos",
+    "storage_bucket": "sritabemashou-pos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8930534219:android:a0f8af8a90f56a56bffece",
+        "android_client_info": {
+          "package_name": "com.example.resturant_billing_software"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9QdsZn_QXpGLF9TDiYXI6-VsVUWPRhbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
